@@ -1,0 +1,18 @@
+# Compiled files
+*.out
+*.exe
+*.o
+*.obj
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Backup files
+*~
+*.swp
+
+# Text files
+Freankenstein.txt
